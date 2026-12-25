@@ -2,9 +2,19 @@
 
 # 박신명 · Shinmyung Park
 
-**Data Platform & Infrastructure Engineer**
+**Hybrid Infrastructure Engineer &nbsp;×&nbsp; Data Engineering**
 
-데이터가 흐르는 길과, 그 길이 도는 인프라를 함께 만들고 운영합니다.
+온프레미스 IDC와 퍼블릭 클라우드를 하나로 잇는 **하이브리드 인프라**를 직접 짓고 운영하며,<br>
+그 위에서 대용량 데이터를 모으고 쌓는 **분산 데이터 파이프라인**을 만듭니다.
+
+![On-Premise](https://img.shields.io/badge/On--Premise_IDC-1C1B19?style=for-the-badge&logo=serverfault&logoColor=white)
+![Hybrid Cloud](https://img.shields.io/badge/Hybrid_Cloud-0F5048?style=for-the-badge&logo=icloud&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![IaC](https://img.shields.io/badge/IaC-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+<br>
+![Data Pipeline](https://img.shields.io/badge/Data_Pipeline-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Distributed Storage](https://img.shields.io/badge/Distributed_Storage-C72E49?style=for-the-badge&logo=minio&logoColor=white)
+![OLAP](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
 
 [![Email](https://img.shields.io/badge/actsloves@gmail.com-1C1B19?style=flat-square&logo=gmail&logoColor=white)](mailto:actsloves@gmail.com)
 ![English](https://img.shields.io/badge/English-%ED%98%91%EC%97%85_%EA%B0%80%EB%8A%A5-0F5048?style=flat-square)
@@ -15,21 +25,46 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>3년 반</h3>VPE · 테크니컬 리드</td>
+<td align="center" width="25%"><h3>IDC + 3 Cloud</h3>자체 IDC · AWS · GCP · 카카오클라우드</td>
+<td align="center" width="25%"><h3>VM 63대</h3>물리 서버 8대 → Proxmox 12노드 · K8s 3개 단독 구축</td>
 <td align="center" width="25%"><h3>24.5억 행</h3>집계 테이블 무중단 교체</td>
-<td align="center" width="25%"><h3>VM 63대</h3>자체 IDC · K8s 클러스터 3개 단독 구축</td>
-<td align="center" width="25%"><h3>18 → 995</h3>블록/초, 처리 병목 해소</td>
+<td align="center" width="25%"><h3>18 → 995</h3>블록/초, 적재 병목 해소</td>
+</tr>
+</table>
+
+## 🧭 하는 일
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏗 하이브리드 인프라
+- 물리 서버 → **Proxmox** 가상화 → **kubeadm Kubernetes**까지 직접 구축
+- 자체 IDC와 GCP · 카카오클라우드 · Akamai를 **Tailscale**로 한 네트워크처럼 연결
+- **Terraform · Ansible**로 설치를 코드화, **Helm · Argo CD** GitOps 배포
+- **Zabbix · Grafana**로 서버 · 앱 · DB 통합 감시, LLM으로 장애 로그 요약
+
+</td>
+<td width="50%" valign="top">
+
+#### 🌊 데이터 적재 · 분산 환경
+- 블록체인 노드 · 거래소 17곳에서 **실시간 수집** (Go · Kafka · NATS)
+- 수집 → 정제 → 적재 **Go ETL**, 실패 구간 자동 재처리, 백프레셔
+- **ClickHouse(hot) / MinIO(cold)** 데이터레이크로 구조 개편
+- 관심을 두고 공부 중: Iceberg · Spark / Flink on Kubernetes
+
+</td>
 </tr>
 </table>
 
 ## 🛠 기술
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,rust,python,ts,kubernetes,terraform,ansible,docker,aws,gcp,linux,kafka,postgres,grafana,nextjs,nestjs&perline=8" alt="Go, Rust, Python, TypeScript, Kubernetes, Terraform, Ansible, Docker, AWS, GCP, Linux, Kafka, PostgreSQL, Grafana, Next.js, NestJS" />
+  <img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,docker,linux,aws,gcp,grafana,go,kafka,postgres,rust,python,ts,nextjs,nestjs&perline=8" alt="Kubernetes, Terraform, Ansible, Docker, Linux, AWS, GCP, Grafana, Go, Kafka, PostgreSQL, Rust, Python, TypeScript, Next.js, NestJS" />
 </p>
 
 <p align="center">
-  <sub>그 밖에 ClickHouse · MinIO · Spark · NATS · Proxmox · Helm · Argo CD · Zabbix · Tailscale · n8n · Claude API</sub>
+  <sub>그 밖에 Proxmox · Helm · Argo CD · Tailscale · Zabbix · ClickHouse · MinIO · Spark · NATS · n8n · Claude API</sub>
 </p>
 
 ## 💼 한 일
