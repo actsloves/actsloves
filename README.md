@@ -69,14 +69,17 @@
 
 </details>
 
-## 🚀 직접 만든 것
+## 🧪 AI Lab — 진행 중인 개인 실험
+
+본업과 별개로, AI 코딩 에이전트와 함께 아이디어를 빠르게 만들어 보는 개인 실험실입니다.
+대표작이라기보다 **AI로 어디까지, 얼마나 빨리 만들 수 있는지** 시험하는 기록이고, 대부분 지금도 고쳐 나가는 중입니다.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧮 [세금계산서 관리 프로그램](https://github.com/actsloves/tax-invoice-manager)
-<a href="https://github.com/actsloves/tax-invoice-manager"><img src="https://raw.githubusercontent.com/actsloves/tax-invoice-manager/main/docs/screenshots/02-unmatched.jpg" alt="세금계산서 관리 프로그램 화면" /></a>
+#### 🧮 [세금계산서 관리 프로그램](https://github.com/actsloves/tax-invoice-manager)
+<sub>🟢 실사용 중</sub>
 
 통장 입금내역을 거래처와 자동 매칭해 홈택스 일괄발급 엑셀로. **매월 400~500건 실사용**, 오픈소스(MIT).
 
@@ -85,7 +88,9 @@
 </td>
 <td width="50%" valign="top">
 
-### 🔎 Gilpost · [gilpost.com](https://gilpost.com)
+#### 🔎 Gilpost · [gilpost.com](https://gilpost.com)
+<sub>🟢 운영 중</sub>
+
 한국 블로그 글을 끝까지 읽고 광고 글을 걸러 내, 무엇을 말했는지 세어서 외국인에게 내놓습니다. 하루 네 번 자동 발행.
 
 > AI는 읽고 판단하고, 프로그램은 센다.
@@ -97,7 +102,9 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🎙️ 렘 — 음성 AI 비서
+#### 🎙️ 렘 — 음성 AI 비서
+<sub>🟡 개인용으로 쓰며 실험 중</sub>
+
 누르고 말하면 듣고, 메시지 · 알림 · 메일 · 일정을 찾아 목소리로 답합니다. 대화 원문 대신 스스로 고른 기억만 남기고, 3D 캐릭터가 감정 · 시선 · 동작으로 반응합니다.
 
 `Python` `Claude API` `STT/TTS` `three.js`
@@ -105,7 +112,9 @@
 </td>
 <td width="50%" valign="top">
 
-### 🧾 [SemuLog](https://github.com/actsloves/semulog)
+#### 🧾 [SemuLog](https://github.com/actsloves/semulog)
+<sub>⚪ 실험 (사용자 없음)</sub>
+
 세무 사무소와 거래처가 기장 자료 · 신고 기한 · 요청을 한곳에서 주고받는 업무 도구.
 
 `Next.js` `TypeScript` `PostgreSQL` `Drizzle`
@@ -115,7 +124,9 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🌱 [내 식물정원](https://github.com/actsloves/plant-care)
+#### 🌱 [내 식물정원](https://github.com/actsloves/plant-care)
+<sub>🟡 개발 중</sub>
+
 사진 한 장으로 등록하고, 날씨와 화분에 맞춰 '흙을 볼 날'과 사진 일기를 챙겨 주는 앱.
 
 `Expo` `React Native` `Python` `PostgreSQL`
@@ -123,7 +134,9 @@
 </td>
 <td width="50%" valign="top">
 
-### 🌌 [푸른 별](https://github.com/actsloves/starlit-blue)
+#### 🌌 [푸른 별](https://github.com/actsloves/starlit-blue)
+<sub>⚪ 실험</sub>
+
 떠난 반려동물을 위한 조용한 온라인 추모 공간. 안치 의식, 사진 갤러리, 방명록.
 
 `Next.js 16` `Prisma` `Auth.js` `Vercel`
