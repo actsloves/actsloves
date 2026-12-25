@@ -117,6 +117,8 @@
 #### 🧮 [세금계산서 관리 프로그램](https://github.com/actsloves/tax-invoice-manager)
 <sub>🟢 실사용 중</sub>
 
+<a href="https://github.com/actsloves/tax-invoice-manager"><img src="https://raw.githubusercontent.com/actsloves/tax-invoice-manager/main/docs/screenshots/02-unmatched.jpg" alt="세금계산서 관리 프로그램 화면" /></a>
+
 통장 입금내역을 거래처와 자동 매칭해 홈택스 일괄발급 엑셀로. **매월 400~500건 실사용**, 오픈소스(MIT).
 
 `Python` `Streamlit` `SQLite`
@@ -126,6 +128,8 @@
 
 #### 🔎 Gilpost · [gilpost.com](https://gilpost.com)
 <sub>🟢 운영 중</sub>
+
+<a href="https://gilpost.com"><img src="images/gilpost.jpg" alt="Gilpost 첫 화면" /></a>
 
 한국 블로그 글을 끝까지 읽고 광고 글을 걸러 내, 무엇을 말했는지 세어서 외국인에게 내놓습니다. 하루 네 번 자동 발행.
 
@@ -138,18 +142,22 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 🎙️ 렘 — 음성 AI 비서
-<sub>🟡 개인용으로 쓰며 실험 중</sub>
+#### 🌌 [푸른 별](https://github.com/actsloves/starlit-blue) · [starlit.blue](https://starlit.blue)
+<sub>⚪ 실험</sub>
 
-누르고 말하면 듣고, 메시지 · 알림 · 메일 · 일정을 찾아 목소리로 답합니다. 대화 원문 대신 스스로 고른 기억만 남기고, 3D 캐릭터가 감정 · 시선 · 동작으로 반응합니다.
+<a href="https://starlit.blue"><img src="images/starlit-blue.jpg" alt="푸른 별 첫 화면" /></a>
 
-`Python` `Claude API` `STT/TTS` `three.js`
+떠난 반려동물을 위한 조용한 온라인 추모 공간. 안치 의식, 사진 갤러리, 방명록.
+
+`Next.js 16` `Prisma` `Auth.js` `Vercel`
 
 </td>
 <td width="50%" valign="top">
 
 #### 🧾 [SemuLog](https://github.com/actsloves/semulog)
 <sub>⚪ 실험 (사용자 없음)</sub>
+
+<a href="https://github.com/actsloves/semulog"><img src="images/semulog.png" alt="SemuLog 통장정리 검토 화면 (예시 데이터)" /></a>
 
 세무 사무소와 거래처가 기장 자료 · 신고 기한 · 요청을 한곳에서 주고받는 업무 도구.
 
@@ -163,6 +171,8 @@
 #### 🌱 [내 식물정원](https://github.com/actsloves/plant-care)
 <sub>🟡 개발 중</sub>
 
+<p align="center"><a href="https://github.com/actsloves/plant-care"><img src="images/plant-care.jpg" width="210" alt="내 식물정원 정원 화면 (시험용 데이터)" /></a></p>
+
 사진 한 장으로 등록하고, 날씨와 화분에 맞춰 '흙을 볼 날'과 사진 일기를 챙겨 주는 앱.
 
 `Expo` `React Native` `Python` `PostgreSQL`
@@ -170,12 +180,14 @@
 </td>
 <td width="50%" valign="top">
 
-#### 🌌 [푸른 별](https://github.com/actsloves/starlit-blue)
-<sub>⚪ 실험</sub>
+#### 🎙️ 렘 — 음성 AI 비서
+<sub>🟡 개인용으로 쓰며 실험 중</sub>
 
-떠난 반려동물을 위한 조용한 온라인 추모 공간. 안치 의식, 사진 갤러리, 방명록.
+<p align="center"><img src="images/rem.jpg" width="210" alt="렘 대화 화면" /></p>
 
-`Next.js 16` `Prisma` `Auth.js` `Vercel`
+누르고 말하면 듣고, 메시지 · 알림 · 메일 · 일정을 찾아 목소리로 답합니다. 대화 원문 대신 스스로 고른 기억만 남기고, 3D 캐릭터가 감정 · 시선 · 동작으로 반응합니다.
+
+`Python` `Claude API` `STT/TTS` `three.js`
 
 </td>
 </tr>
